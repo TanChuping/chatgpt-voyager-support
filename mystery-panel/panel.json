@@ -119,7 +119,7 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://raw.githubusercontent.com/TanChuping/chatgpt-voyager-support/refs/heads/main/mystery-panel/assets/alipay.png",
+                "url": "https://raw.githubusercontent.com/TanChuping/chatgpt-voyager-support/refs/heads/main/support-assets/alipay-qr.jpg?v=20261205",
                 "text": {
                   "zh": "支付宝二维码",
                   "en": "Alipay QR code",
