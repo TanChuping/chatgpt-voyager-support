@@ -3,10 +3,10 @@
   "title": "赞助作者买个索尼键盘",
   "titleZh": "赞助作者买个索尼键盘",
   "titleEn": "Keyboard fund",
-  "description": "这个工具会继续免费。赞助不是必须的，但会让作者吃顿好的，买点好玩意。\n-感谢 Zhy54 打赏的 15.13 块钱。",
-  "descriptionZh": "这个工具会继续免费。赞助不是必须的，但会让作者吃顿好的，买点好玩意。\n-感谢 Zhy54 打赏的 15.13 块钱。",
-  "descriptionEn": "This tool will stay free. Sponsorship is optional, but it helps the author eat something nice and buy fun gear.",
-  "current": 30.13,
+  "description": "这个工具会继续免费。赞助不是必须的，但会让作者吃顿好的，买点好玩意。\n-感谢 exshane 打赏的 8.88 块钱。",
+  "descriptionZh": "这个工具会继续免费。赞助不是必须的，但会让作者吃顿好的，买点好玩意。\n-感谢 exshane 打赏的 8.88 块钱。",
+  "descriptionEn": "This tool will stay free. Sponsorship is optional, but it helps the author eat something nice and buy fun gear.\n- Thank you to exshane for contributing CNY 8.88.",
+  "current": 44.21,
   "target": 200,
   "currency": "CNY",
   "kofiUrl": "https://ko-fi.com/nekonekomeowmeow",
@@ -17,23 +17,23 @@
   "localizedCopy": {
     "ja": {
       "title": "作者の Sony キーボード購入を支援",
-      "description": "このツールは今後も無料で提供します。支援は任意ですが、作者がおいしいものを食べたり、楽しいアイテムを買ったりする助けになります。\n- 15.13 元をご支援くださった Zhy54 さん、ありがとうございます。"
+      "description": "このツールは今後も無料で提供します。支援は任意ですが、作者がおいしいものを食べたり、楽しいアイテムを買ったりする助けになります。\n- 8.88 元をご支援くださった exshane さん、ありがとうございます。"
     },
     "fr": {
       "title": "Aidez l’auteur à s’offrir un clavier Sony",
-      "description": "Cet outil restera gratuit. Le soutien financier est facultatif, mais il permet à l’auteur de s’offrir un bon repas et quelques objets sympas.\n- Merci à Zhy54 pour son don de 15.13 yuans."
+      "description": "Cet outil restera gratuit. Le soutien financier est facultatif, mais il permet à l’auteur de s’offrir un bon repas et quelques objets sympas.\n- Merci à exshane pour son don de 8.88 yuans."
     },
     "de": {
       "title": "Unterstütze den Autor beim Kauf einer Sony-Tastatur",
-      "description": "Dieses Tool bleibt kostenlos. Eine Spende ist freiwillig, hilft dem Autor aber dabei, sich ein gutes Essen und ein paar schöne Dinge zu gönnen.\n- Vielen Dank an Zhy54 für die Spende von 15.13 Yuan."
+      "description": "Dieses Tool bleibt kostenlos. Eine Spende ist freiwillig, hilft dem Autor aber dabei, sich ein gutes Essen und ein paar schöne Dinge zu gönnen.\n- Vielen Dank an exshane für die Spende von 8.88 Yuan."
     },
     "es": {
       "title": "Ayuda al autor a comprar un teclado Sony",
-      "description": "Esta herramienta seguirá siendo gratuita. El apoyo económico es opcional, pero ayuda al autor a disfrutar de una buena comida y comprar algunas cosas divertidas.\n- Gracias a Zhy54 por su donación de 15.13 yuanes."
+      "description": "Esta herramienta seguirá siendo gratuita. El apoyo económico es opcional, pero ayuda al autor a disfrutar de una buena comida y comprar algunas cosas divertidas.\n- Gracias a exshane por su donación de 8.88 yuanes."
     },
     "ru": {
       "title": "Помогите автору купить клавиатуру Sony",
-      "description": "Этот инструмент останется бесплатным. Поддержка добровольна, но помогает автору вкусно поесть и купить что-нибудь интересное.\n- Спасибо Zhy54 за пожертвование в размере 15.13 юаня."
+      "description": "Этот инструмент останется бесплатным. Поддержка добровольна, но помогает автору вкусно поесть и купить что-нибудь интересное.\n- Спасибо exshane за пожертвование в размере 8.88 юаня."
     }
   }
 }

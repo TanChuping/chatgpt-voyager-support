@@ -67,7 +67,7 @@
     [
       {
         "type": "progress",
-        "value": 30.13,
+        "value": 44.21,
         "max": 200,
         "unit": "CNY"
       }
@@ -160,13 +160,13 @@
       {
         "type": "caption",
         "text": {
-          "zh": "感谢 Zhy54 打赏的 15.13 块钱。",
-          "en": "Thank you to Zhy54 for contributing CNY 15.13.",
-          "ja": "15.13 元をご支援くださった Zhy54 さん、ありがとうございます。",
-          "fr": "Merci à Zhy54 pour son don de 15.13 yuans.",
-          "de": "Vielen Dank an Zhy54 für die Spende von 15.13 Yuan.",
-          "es": "Gracias a Zhy54 por su donación de 15.13 yuanes.",
-          "ru": "Спасибо Zhy54 за пожертвование в размере 15.13 юаня."
+          "zh": "感谢 exshane 打赏的 8.88 块钱。",
+          "en": "Thank you to exshane for contributing CNY 8.88.",
+          "ja": "8.88 元をご支援くださった exshane さん、ありがとうございます。",
+          "fr": "Merci à exshane pour son don de 8.88 yuans.",
+          "de": "Vielen Dank an exshane für die Spende von 8.88 Yuan.",
+          "es": "Gracias a exshane por su donación de 8.88 yuanes.",
+          "ru": "Спасибо exshane за пожертвование в размере 8.88 юаня."
         }
       }
     ]
